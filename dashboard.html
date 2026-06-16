@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - FitLife Gym</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+    <!-- ===== NAVEGACIÓN ===== -->
+    <nav class="dashboard-nav">
+        <h2>🏋️ FitLife Gym</h2>
+        <ul>
+            <li><a href="dashboard.html" class="active">📊 Dashboard</a></li>
+            <li><a href="clientes.html">👥 Clientes</a></li>
+            <li><a href="horarios.html">📅 Horarios</a></li>
+            <li><a href="index.html">🏠 Inicio</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== CONTENIDO PRINCIPAL ===== -->
+    <main class="dashboard-main">
+        <h1>Panel de Control</h1>
+
+        <!-- Tarjetas de métricas -->
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-info">
+                    <h3>Total Clientes</h3>
+                    <p id="totalClientes">0</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📅</div>
+                <div class="stat-info">
+                    <h3>Total Horarios</h3>
+                    <p id="totalHorarios">0</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <div class="stat-info">
+                    <h3>Clientes Activos</h3>
+                    <p id="clientesActivos">0</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">⏰</div>
+                <div class="stat-info">
+                    <h3>Horarios Ocupados</h3>
+                    <p id="horariosOcupados">0</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Acciones rápidas -->
+        <section class="quick-actions">
+            <h2>Acciones Rápidas</h2>
+            <div class="actions-grid">
+                <a href="clientes.html" class="action-btn">➕ Nuevo Cliente</a>
+                <a href="horarios.html" class="action-btn">➕ Nuevo Horario</a>
+                <a href="clientes.html" class="action-btn">📋 Ver Clientes</a>
+                <a href="horarios.html" class="action-btn">📋 Ver Horarios</a>
+            </div>
+        </section>
+
+        <!-- Últimos registros -->
+        <section class="recent-records">
+            <h2>Últimos Clientes Registrados</h2>
+            <div id="ultimosClientes" class="table-container">
+                <p>No hay clientes registrados aún.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
